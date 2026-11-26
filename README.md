@@ -3,6 +3,8 @@
 
 A modern multi-tenant SaaS booking platform designed for small and medium-sized service businesses, including beauty salons, dental clinics, barbershops and wellness studios.
 
+**Project Status: Functional Prototype – Active Development**
+
 ## Project Overview
 
 AllSaaS provides a centralized booking and business management system that can be integrated with independently developed business websites.
@@ -33,15 +35,25 @@ AllSaaS provides a centralized booking and business management system that can b
 | Netlify | Deployment and hosting |
 | Resend | Email notifications |
 
-## Website Integration
+## Screenshots
 
-The platform supports integration with custom business websites through a public booking API.
+### Administration Dashboard
 
-### Live Example – Luma Skin House
+<img width="1899" height="986" alt="AllSaaS Administration Dashboard" src="https://github.com/user-attachments/assets/2bd92a0d-00fe-43cd-b8e0-361cc6271bb7" />
 
-A modern skincare studio website connected to the AllSaaS booking platform.
+## Live Demo Integrations
 
-[View Live Website](https://luma-skin-house.netlify.app/)
+The following concept websites are currently integrated with the AllSaaS booking platform through its public booking API.
+
+### Luma Skin House
+
+[Visit Live Demo](https://luma-skin-house.netlify.app/)
+
+### Sorelle Studio
+
+[Visit Live Demo](https://sorelle-studio.netlify.app/)
+
+Both websites are demonstration concepts created to showcase the integration of independent business websites with a centralized multi-tenant booking platform.
 
 ## Platform
 
@@ -49,7 +61,13 @@ A modern skincare studio website connected to the AllSaaS booking platform.
 
 ## Project Status
 
-Actively developed as an independent SaaS project.
+**Functional Prototype – Active Development**
+
+AllSaaS is an independent SaaS concept currently under active development.
+
+The platform and its connected demo websites demonstrate multi-tenant architecture, online booking, business administration and external API integration.
+
+The project is not yet a finished commercial product.
 
 ## Source Code
 
